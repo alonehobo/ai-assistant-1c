@@ -56,7 +56,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor/>
-			<Version>0.2.0.12</Version>
+			<Version>0.2.0.13</Version>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation/>
 			<DetailedInformation/>
@@ -71,6 +71,8 @@
 			<StyleItem>ПоясняющийТекст</StyleItem>
 			<StyleItem>ИИА_ЦветТекстаУспех</StyleItem>
 			<StyleItem>ИИА_ЦветТекстаПредупреждение</StyleItem>
+			<StyleItem>ВажнаяНадписьШрифт</StyleItem>
+			<StyleItem>ПоясняющийОшибкуТекст</StyleItem>
 			<CommonPicture>ИИА_Ассистент</CommonPicture>
 			<CommonPicture>ИИА_ПрофильДоступа</CommonPicture>
 			<CommonPicture>ИИА_ВыполненоУспешно</CommonPicture>
@@ -169,6 +171,8 @@
 			<Catalog>ИИА_Диалоги</Catalog>
 			<Catalog>ИИА_ВерсииПолитик</Catalog>
 			<Catalog>ИИА_КарточкиОтчетов</Catalog>
+			<Catalog>Пользователи</Catalog>
+			<Catalog>ГруппыПользователей</Catalog>
 			<Enum>ИИА_КлассыДанных</Enum>
 			<Enum>ИИА_УровниДоверия</Enum>
 			<Enum>ИИА_ПротоколыAPI</Enum>

@@ -64,7 +64,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<Width>4</Width>
 					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИспользуетсяКонтекстноеМеню" id="15"/>
 					<ExtendedTooltip name="ИспользуетсяРасширеннаяПодсказка" id="16"/>
@@ -118,7 +117,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<Width>9</Width>
 					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоддерживаетИзображенияКонтекстноеМеню" id="33"/>
 					<ExtendedTooltip name="ПоддерживаетИзображенияРасширеннаяПодсказка" id="34"/>

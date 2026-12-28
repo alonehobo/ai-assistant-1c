@@ -139,7 +139,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<Width>5</Width>
 					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИнцидентКонтекстноеМеню" id="30"/>
 					<ExtendedTooltip name="ИнцидентРасширеннаяПодсказка" id="31"/>
